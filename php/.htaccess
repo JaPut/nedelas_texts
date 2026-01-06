@@ -1,0 +1,7 @@
+# (Optional) Security hardening:
+# If you want to block direct web access to /php (except /php/api),
+# uncomment the rules below and ensure your hosting allows overrides.
+#
+# <IfModule mod_authz_core.c>
+#   Require all denied
+# </IfModule>
